@@ -98,7 +98,7 @@ if (range) {
       const tick = (t) => {
         if (stop) return;
         t0 = t0 ?? t;
-        const x = Math.max(0, Math.min(1, (t - t0 - 500) / 2000));
+        const x = Math.max(0, Math.min(1, (t - t0 - 500) / 5000));
         range.value = Math.round(100 * (x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2)); draw();
         if (x < 1) requestAnimationFrame(tick);
       };
